@@ -507,6 +507,31 @@ H.265, MPEG-H Parte2 o HEVC (High Efficiency Video Coding «codificación de ví
 
 Asimismo puede ser utilizado para proporcionar mejor calidad de videos con la misma tasa de datos. Es compatible con la televisión en ultraalta definición y resoluciones hasta 8192x4320.
 
+**AV1**
+
+AV1 (AOMedia Video 1) es un códec de vídeo desarrollado por la Alliance for Open Media (AOMedia), una alianza fundada por empresas tecnológicas y audiovisuales.
+
+Entre sus miembros fundadores y participantes destacan Google, Mozilla, Netflix, Amazon, Microsoft, Intel, NVIDIA, AMD y otros actores del sector.
+
+Su objetivo principal era crear un códec:
+- **Abierto**.
+- Diseñado para evitar royalties de códec.
+- Más eficiente que H.264 y competitivo con H.265.
+- Adecuado para streaming, vídeo web, 4K, HDR y, potencialmente, resoluciones superiores.
+- Que pudiera implementarse en múltiples plataformas y dispositivos.
+
+AV1 se publicó en 2018.
+
+AV1 no limita la calidad ni a 1080p ni a 4K. Puede trabajar con:
+- 1080p (Full HD)
+- 4K (UHD)
+- 8K
+- HDR, incluido soporte de metadatos HDR
+- 8, 10 y hasta 12 bits, dependiendo del perfil
+- Diferentes formatos de submuestreo de color, incluido 4:4:4 en perfiles específicos.
+
+La Alliance for Open Media publicó la especificación **AV2** en **2026**. Es la siguiente generación de esta familia y busca mejorar la eficiencia de compresión y ampliar sus posibilidades, aunque AV1 sigue siendo la tecnología madura y desplegada actualmente.
+
 
 ## 4.2. Formatos de archivo
 
