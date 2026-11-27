@@ -555,7 +555,7 @@ Para hacer uso de esta funcionalidad no basta con tener código HTML. Es necesar
 
 > [!NOTE] 
 > 
-> Firefox no soporta PIP
+> Firefox para Android no soporta PIP
 
 **Ejemplo**
 
