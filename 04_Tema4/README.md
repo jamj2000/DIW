@@ -626,9 +626,11 @@ En este caso hemos usado además la propiedad **`animation-range: entry 25% cove
   - https://codepen.io/carmenansio/pen/ZEVOqOY
 
 **SOPORTE**
-(a fecha de 2 Dic 2023)
+(a fecha de 4 Dic 2026)
 
 ![animation scroll](assets/animation-scroll.png)
+
+![animation scroll](assets/animation-view.png)
 
 ## 7.2. View Transitions
 
@@ -650,7 +652,7 @@ La API View Transitions proporciona un mecanismo para crear fácilmente transici
 - https://http203-playlist.netlify.app/
 
 **SOPORTE**
-(a fecha de 2 Dic 2023)
+(a fecha de 4 Dic 2026)
 
 ![view transitions](assets/view-transitions.png)
 
@@ -697,4 +699,3 @@ La API View Transitions proporciona un mecanismo para crear fácilmente transici
 - [Video: Cómo ANIMAR Imágenes (Galería CSS GRID)](https://www.youtube.com/watch?v=vtIMLry3BiU&list=PLP7LlHfxfuM-mKDdrIRsu_xieIVv8UsEa&index=14)
 - [Lista de videos: RETO 100 dias CSS](https://www.youtube.com/playlist?list=PLhVFSJ7h7bHSnwF_AvukvFHWKjqedntU6)
 - [Lista de videos: CSS Isométrico](https://www.youtube.com/watch?v=YRp8kSUZiss&list=PL5e68lK9hEzclSmLas50cetVaTYHfLQda)
-  
