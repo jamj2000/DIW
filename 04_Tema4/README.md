@@ -87,7 +87,7 @@ Para aprender como aplicar un estilizado básico a los formularios puedes consul
 > 
 > Un ejemplo muy habitual es utilizar outline para indicar que un input tiene el foco (:focus):
 >
-```css
+>```css
 > input:focus {
 >    outline: 2px solid dodgerblue;
 >    outline-offset: 2px;
