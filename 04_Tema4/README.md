@@ -692,7 +692,6 @@ La API View Transitions proporciona un mecanismo para crear fácilmente transici
 - [Video: Happy New Year 2024 Text Animation](https://www.youtube.com/watch?v=G685JsiQM3E)
 - [Video: Happy New Year](https://www.youtube.com/watch?v=OReoxhzqQWU)
 - [Video: Happy New Year](https://www.youtube.com/watch?v=SjfagaNWi3Y)
-- [Video: Cubo 3D animado](https://www.youtube.com/watch?v=n_0wWqv17DE)
 - [Video: Cubo 3D animado con luz ambiente](https://www.youtube.com/watch?v=nOdDtnHWaDo)
 - [Video: Tarjeta con fondo semitransparente difuminado usando backdrop-filter: blur](https://www.youtube.com/watch?v=g_d9nczOvtY)
 - [Video: Varias tarjetas con fondo semitransparente difuminado usando backdrop-filter: blur](https://www.youtube.com/watch?v=tLWaDbpw-LI)
