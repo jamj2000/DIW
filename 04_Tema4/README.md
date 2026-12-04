@@ -63,6 +63,36 @@ Para aprender como aplicar un estilizado básico a los formularios puedes consul
 
 - [W3School - Aplicar estilos a formularios](https://www.w3schools.com/css/css_form.asp)
 
+> [!NOTE]
+>
+> **DIFERENCIA ENTRE BORDER Y OUTLINE**
+>
+> **border (borde)**
+> - Forma parte del tamaño del elemento.
+> - Ocupa espacio y puede modificar sus dimensiones.
+> - Puedes configurar cada lado por separado.
+> - Puede tener bordes redondeados con border-radius.
+>
+> **outline (contorno)**
+> - No forma parte del tamaño del elemento.
+> - No ocupa espacio ni modifica sus dimensiones.
+> - Se dibuja por fuera del borde (border).
+> - No permite configurar cada lado de forma independiente.
+> - Puede separarse del borde mediante outline-offset.
+>
+> **Resumen**
+>  
+> - `border`: para diseñar cajas, tarjetas, botones, inputs, separadores, etc.
+> - `outline`: para resaltar elementos sin modificar su tamaño o desplazar otros elementos.
+> 
+> Un ejemplo muy habitual es utilizar outline para indicar que un input tiene el foco (:focus):
+>
+```css
+> input:focus {
+>    outline: 2px solid dodgerblue;
+>    outline-offset: 2px;
+> }
+>```
 
 ## 2.1. Selectores de atributos
 
